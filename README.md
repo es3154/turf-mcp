@@ -4,6 +4,10 @@
 
 基于 Turf.js 构建的地理空间分析 MCP 服务。
 
+<a href="https://glama.ai/mcp/servers/@es3154/turf-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@es3154/turf-mcp/badge" alt="Turf-MCP MCP server" />
+</a>
+
 ## 简介
 
 Turf-MCP 是一个 Python 库，提供基于 Turf.js 的地理空间分析功能，通过 Model Context Protocol (MCP) 暴露为工具和资源。它支持空间几何图形的测量、空间关系判断、坐标转换与偏移等核心功能。
@@ -237,4 +241,3 @@ MIT License
 
 - 文档: [GitHub Repository](https://github.com/es3154/turf-mcp)
 - 问题: [GitHub Issues](https://github.com/es3154/turf-mcp/issues)
-
